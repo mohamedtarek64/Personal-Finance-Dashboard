@@ -1,0 +1,43 @@
+.goals-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.goals-list__item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 1.5rem;
+}
+
+.goals-list__item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.goals-list__name {
+  margin: 0 0 0.35rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.goals-list__meta {
+  margin: 0.5rem 0;
+  color: var(--color-muted);
+}
+
+.goals-list__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-end;
+}
+
+.goals-list__deadline {
+  margin: 0.25rem 0 0;
+}
+

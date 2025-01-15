@@ -1,0 +1,77 @@
+.budget-card {
+  display: grid;
+  gap: 1.5rem;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 1.75rem 2rem;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 20px 44px -38px rgba(15, 23, 42, 0.24);
+}
+
+.budget-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.budget-card__title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.budget-card__subtitle {
+  margin: 0.35rem 0 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.budget-card__body {
+  display: grid;
+  gap: 1rem;
+}
+
+.budget-card__metric {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #475569;
+}
+
+.budget-card__metric strong {
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.budget-card__metric strong.is-over {
+  color: #dc2626;
+}
+
+.budget-card__progress {
+  display: grid;
+  gap: 0.4rem;
+  color: #475569;
+  font-size: 0.85rem;
+}
+
+.budget-card__progress-bar {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.25);
+  overflow: hidden;
+}
+
+.budget-card__progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #2563eb, #60a5fa);
+  transition: width 200ms ease;
+}
+
+.budget-card__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}

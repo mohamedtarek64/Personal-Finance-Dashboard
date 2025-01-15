@@ -1,0 +1,39 @@
+.budget-form {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.budget-form__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.budget-form label {
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.budget-form input,
+.budget-form select {
+  padding: 0.75rem 0.95rem;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: #f8fafc;
+}
+
+.budget-form__toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.budget-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}

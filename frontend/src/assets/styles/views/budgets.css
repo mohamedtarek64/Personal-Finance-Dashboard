@@ -1,0 +1,330 @@
+.budgets-page {
+  display: grid;
+  gap: 2.75rem;
+  padding: 3rem 3.5rem 4rem;
+  background: linear-gradient(180deg, rgba(226, 232, 240, 0.35) 0%, rgba(248, 250, 252, 0.8) 100%);
+}
+
+.budgets-hero {
+  display: grid;
+  grid-template-columns: minmax(320px, 1.4fr) minmax(280px, 1fr);
+  gap: 2.5rem;
+  padding: 2.75rem 3rem;
+  border-radius: 32px;
+  background: linear-gradient(135deg, rgba(15, 118, 110, 0.12), rgba(37, 99, 235, 0.1));
+  border: 1px solid rgba(14, 116, 144, 0.15);
+  box-shadow: 0 32px 60px -42px rgba(14, 116, 144, 0.3);
+}
+
+.budgets-hero__info {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.budgets-hero__eyebrow {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(14, 116, 144, 0.72);
+}
+
+.budgets-hero__title {
+  margin: 0;
+  font-size: 2.4rem;
+  line-height: 1.28;
+  color: #042f2e;
+  font-weight: 700;
+}
+
+.budgets-hero__description {
+  margin: 0;
+  font-size: 1.02rem;
+  color: rgba(15, 23, 42, 0.7);
+}
+
+.budgets-hero__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.budgets-hero__primary,
+.budgets-hero__secondary {
+  padding: 0.9rem 1.6rem;
+  border-radius: 18px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.budgets-hero__primary {
+  background: linear-gradient(135deg, #0f766e, #10b981);
+  color: #f8fafc;
+  box-shadow: 0 20px 40px -22px rgba(16, 185, 129, 0.46);
+}
+
+.budgets-hero__primary:hover {
+  transform: translateY(-2px);
+}
+
+.budgets-hero__secondary {
+  background: rgba(15, 23, 42, 0.05);
+  color: #0f172a;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+.budgets-hero__secondary:hover {
+  transform: translateY(-2px);
+}
+
+.budgets-hero__insights {
+  display: grid;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 24px;
+  padding: 1.75rem;
+  border: 1px solid rgba(148, 163, 184, 0.26);
+}
+
+.budgets-insight {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.budgets-insight__label {
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(15, 23, 42, 0.55);
+}
+
+.budgets-insight__value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0d9488;
+}
+
+.budgets-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(360px, 1.2fr);
+  gap: 2rem;
+}
+
+.budgets-panel {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.budgets-panel__card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 1.8rem;
+  display: grid;
+  gap: 1.2rem;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 18px 38px -30px rgba(15, 23, 42, 0.18);
+}
+
+.budgets-panel__card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.budgets-panel__card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.budgets-panel__filters {
+  display: grid;
+  gap: 1rem;
+}
+
+.budgets-panel__filters label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.budgets-panel__filters select {
+  padding: 0.7rem 0.9rem;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: #f8fafc;
+}
+
+.budgets-panel__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.budgets-panel__list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 0.75rem;
+  border-radius: 14px;
+  background: rgba(241, 245, 249, 0.6);
+}
+
+.budgets-panel__badge {
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.budgets-panel__badge--success {
+  background: rgba(22, 163, 74, 0.12);
+  color: #15803d;
+}
+
+.budgets-panel__badge--warning {
+  background: rgba(234, 179, 8, 0.16);
+  color: #b45309;
+}
+
+.budgets-panel__badge--danger {
+  background: rgba(239, 68, 68, 0.16);
+  color: #b91c1c;
+}
+
+.budgets-table {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 2rem 2.3rem;
+  display: grid;
+  gap: 1.5rem;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 22px 48px -40px rgba(15, 23, 42, 0.22);
+}
+
+.budgets-table__header h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #0f172a;
+}
+
+.budgets-table__header p {
+  margin: 0.45rem 0 0;
+  color: #64748b;
+}
+
+.budgets-table__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.budgets-table__grid {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.budgets-table__grid th,
+.budgets-table__grid td {
+  padding: 0.9rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.7);
+}
+
+.budgets-table__grid th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #94a3b8;
+}
+
+.budgets-table__cell {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.budgets-table__cell strong {
+  color: #0f172a;
+}
+
+.budgets-table__cell span {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.budgets-table__actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+.budgets-table__empty {
+  text-align: center;
+  padding: 1.5rem 0;
+  color: #94a3b8;
+}
+
+.budgets-modal__grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.budgets-modal__grid label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.budgets-modal__grid input,
+.budgets-modal__grid select {
+  padding: 0.75rem 0.95rem;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: #f8fafc;
+}
+
+.budgets-modal__toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+}
+
+.budgets-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 1080px) {
+  .budgets-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .budgets-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .budgets-page {
+    padding: 2rem 1.5rem 3rem;
+  }
+
+  .budgets-hero {
+    padding: 2rem;
+  }
+
+  .budgets-table {
+    padding: 1.75rem;
+  }
+}
+

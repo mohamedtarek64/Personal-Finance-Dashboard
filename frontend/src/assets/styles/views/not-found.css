@@ -1,0 +1,117 @@
+.not-found {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(320px, 1fr) minmax(320px, 1fr);
+  align-items: center;
+  gap: 3rem;
+  padding: 3.5rem 4rem;
+  background: radial-gradient(circle at 10% 10%, rgba(99, 102, 241, 0.18), transparent 60%),
+    radial-gradient(circle at 90% -10%, rgba(14, 116, 144, 0.16), transparent 58%), #0f172a;
+  color: #e2e8f0;
+}
+
+.not-found__panel {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 520px;
+}
+
+.not-found__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.18);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #a5b4fc;
+}
+
+.not-found__title {
+  margin: 0;
+  font-size: 2.8rem;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.not-found__description {
+  margin: 0;
+  font-size: 1.05rem;
+  color: rgba(226, 232, 240, 0.85);
+}
+
+.not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.not-found__visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+.not-found__planet {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.8), rgba(59, 130, 246, 0.68));
+  box-shadow: inset -24px -28px 48px rgba(30, 64, 175, 0.22), 0 36px 72px -42px rgba(15, 23, 42, 0.55);
+}
+
+.not-found__orbit {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 1px dashed rgba(148, 163, 184, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: orbit-spin 18s linear infinite;
+}
+
+.not-found__orbit span {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #38bdf8;
+}
+
+.not-found__orbit span:nth-child(2) {
+  transform: rotate(130deg) translateX(160px);
+  background: #a5b4fc;
+}
+
+.not-found__orbit span:nth-child(3) {
+  transform: rotate(250deg) translateX(160px);
+  background: #14b8a6;
+}
+
+@keyframes orbit-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 1024px) {
+  .not-found {
+    grid-template-columns: 1fr;
+    padding: 2.5rem 2rem;
+    text-align: center;
+  }
+
+  .not-found__panel {
+    margin: 0 auto;
+  }
+
+  .not-found__actions {
+    justify-content: center;
+  }
+}

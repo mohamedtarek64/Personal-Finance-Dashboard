@@ -1,0 +1,75 @@
+.budget-progress {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.budget-progress__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.budget-progress__header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.budget-progress__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.budget-progress__item {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.budget-progress__meta {
+  display: flex;
+  justify-content: space-between;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.budget-progress__amount {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.budget-progress__bar {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.2);
+  overflow: hidden;
+}
+
+.budget-progress__fill {
+  height: 100%;
+  border-radius: inherit;
+  transition: width 200ms ease;
+}
+
+.budget-progress__fill.is-success {
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+}
+
+.budget-progress__fill.is-warning {
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+}
+
+.budget-progress__fill.is-danger {
+  background: linear-gradient(135deg, #ef4444, #f87171);
+}
+
+.budget-progress__footer {
+  display: flex;
+  justify-content: space-between;
+  color: #64748b;
+  font-size: 0.85rem;
+}

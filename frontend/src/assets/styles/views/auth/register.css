@@ -1,0 +1,206 @@
+.auth-register {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(320px, 0.9fr) minmax(320px, 1.1fr);
+  background: radial-gradient(circle at 25% 18%, rgba(16, 185, 129, 0.16), transparent 58%),
+    radial-gradient(circle at 90% -10%, rgba(59, 130, 246, 0.18), transparent 60%), #0f172a;
+  padding: 3rem;
+  gap: 3rem;
+}
+
+.register-card {
+  align-self: center;
+  width: 100%;
+  max-width: 440px;
+  background: rgba(15, 23, 42, 0.25);
+  border-radius: 28px;
+  padding: 2.75rem;
+  display: grid;
+  gap: 2rem;
+  color: #e2e8f0;
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 26px 60px -38px rgba(14, 116, 144, 0.55);
+}
+
+.register-card__header h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.register-card__header p {
+  margin: 0.5rem 0 0;
+  color: rgba(226, 232, 240, 0.76);
+}
+
+.register-card__progress {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: rgba(226, 232, 240, 0.65);
+}
+
+.register-card__progress-bar {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.25);
+  overflow: hidden;
+}
+
+.register-card__progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.85), rgba(59, 130, 246, 0.75));
+  width: 33%;
+}
+
+.register-card__form {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.register-card__field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.register-card__field span {
+  font-size: 0.9rem;
+  color: rgba(226, 232, 240, 0.8);
+}
+
+.register-card__field input {
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background-color: rgba(15, 23, 42, 0.55);
+  color: #f8fafc;
+  transition: border-color var(--transition-base), box-shadow var(--transition-base), background-color var(--transition-base);
+}
+
+.register-card__field input:focus {
+  border-color: rgba(16, 185, 129, 0.6);
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+  background-color: rgba(15, 23, 42, 0.8);
+  outline: none;
+}
+
+.register-card__policies {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(226, 232, 240, 0.75);
+  display: flex;
+  gap: 0.5rem;
+}
+
+.register-card__policies input {
+  width: 16px;
+  height: 16px;
+  accent-color: #22c55e;
+}
+
+.register-card__submit {
+  justify-content: center;
+  padding: 0.9rem 1.5rem;
+  border-radius: 16px;
+  font-size: 1rem;
+  background: linear-gradient(135deg, #22c55e, #14b8a6);
+  box-shadow: 0 18px 40px -24px rgba(14, 116, 144, 0.8);
+}
+
+.register-card__footer {
+  margin: 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: rgba(226, 232, 240, 0.74);
+}
+
+.register-card__footer a {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.register-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.register-cta__panel {
+  width: 100%;
+  max-width: 520px;
+  padding: 3rem;
+  border-radius: 32px;
+  background: linear-gradient(140deg, rgba(15, 23, 42, 0.8), rgba(15, 118, 110, 0.72));
+  color: #ecfeff;
+  display: grid;
+  gap: 1.75rem;
+  box-shadow: 0 36px 86px -50px rgba(15, 23, 42, 0.75);
+}
+
+.register-cta__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: rgba(6, 182, 212, 0.15);
+  color: rgba(224, 242, 254, 0.9);
+}
+
+.register-cta__status .base-icon {
+  color: currentColor;
+}
+
+.register-cta__title {
+  margin: 0;
+  font-size: 2.2rem;
+  line-height: 1.28;
+  font-weight: 700;
+}
+
+.register-cta__description {
+  margin: 0;
+  color: rgba(224, 242, 254, 0.8);
+  font-size: 1.05rem;
+}
+
+.register-cta__features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.register-cta__features li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: rgba(224, 242, 254, 0.88);
+}
+
+.register-cta__feature-icon {
+  color: rgba(224, 242, 254, 0.9);
+}
+
+@media (max-width: 1024px) {
+  .auth-register {
+    grid-template-columns: 1fr;
+    padding: 2rem;
+    gap: 2rem;
+  }
+
+  .register-card {
+    order: 2;
+  }
+
+  .register-cta {
+    order: 1;
+  }
+}

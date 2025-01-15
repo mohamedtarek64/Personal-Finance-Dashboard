@@ -1,0 +1,39 @@
+.goal-milestone {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+  border-radius: 18px;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  background: rgba(248, 250, 252, 0.85);
+}
+
+.goal-milestone__status {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  align-self: center;
+  background: rgba(148, 163, 184, 0.4);
+}
+
+.goal-milestone__status.is-complete {
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+}
+
+.goal-milestone strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: #0f172a;
+}
+
+.goal-milestone p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.goal-milestone small {
+  display: block;
+  margin-top: 0.35rem;
+  color: #94a3b8;
+}

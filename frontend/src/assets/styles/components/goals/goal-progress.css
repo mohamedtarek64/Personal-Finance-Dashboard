@@ -1,0 +1,49 @@
+.goal-progress {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.goal-progress__ring {
+  width: 120px;
+  height: 120px;
+}
+
+.goal-progress__background {
+  fill: none;
+  stroke: rgba(148, 163, 184, 0.25);
+  stroke-width: 12;
+}
+
+.goal-progress__indicator {
+  fill: none;
+  stroke: url(#goal-progress-gradient);
+  stroke-width: 12;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: 60px 60px;
+}
+
+.goal-progress__percentage {
+  font-size: 1.4rem;
+  font-weight: 700;
+  fill: #0f172a;
+}
+
+.goal-progress__metrics {
+  display: grid;
+  gap: 0.75rem;
+  color: #475569;
+}
+
+.goal-progress__metrics span {
+  display: block;
+  font-size: 0.85rem;
+}
+
+.goal-progress__metrics strong {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 1.1rem;
+  color: #0f172a;
+}

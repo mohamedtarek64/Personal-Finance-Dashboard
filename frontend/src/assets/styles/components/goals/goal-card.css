@@ -1,0 +1,95 @@
+.goal-card {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1.75rem 2rem;
+  border-radius: 24px;
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.75);
+  box-shadow: 0 22px 48px -44px rgba(15, 23, 42, 0.24);
+}
+
+.goal-card__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.goal-card__header h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #0f172a;
+}
+
+.goal-card__header p {
+  margin: 0.35rem 0 0;
+  color: #64748b;
+}
+
+.goal-card__body {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.goal-card__metrics {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.goal-card__metrics span {
+  display: block;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.goal-card__metrics strong {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 1.1rem;
+  color: #0f172a;
+}
+
+.goal-card__progress {
+  display: grid;
+  gap: 0.35rem;
+  color: #475569;
+  font-size: 0.85rem;
+}
+
+.goal-card__progress-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.25);
+  overflow: hidden;
+}
+
+.goal-card__progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #0ea5e9, #22c55e);
+  transition: width 200ms ease;
+}
+
+.goal-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.goal-card__deadline {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.goal-card__deadline strong {
+  color: #0f172a;
+}
+
+.goal-card__actions {
+  display: flex;
+  gap: 0.5rem;
+}

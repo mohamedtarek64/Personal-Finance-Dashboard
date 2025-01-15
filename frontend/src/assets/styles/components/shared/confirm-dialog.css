@@ -1,0 +1,17 @@
+.confirm-dialog {
+  display: grid;
+  gap: 1.5rem;
+  padding-top: 0.5rem;
+}
+
+.confirm-dialog p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.confirm-dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}

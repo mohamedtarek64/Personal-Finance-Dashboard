@@ -1,0 +1,239 @@
+.balance-card {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.balance-card__value {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.balance-card__currency {
+  font-size: 1rem;
+  color: var(--color-muted);
+}
+
+.balance-card__amount {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.balance-card__metrics {
+  display: flex;
+  gap: 2rem;
+}
+
+.balance-card__metric-label {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.balance-card__metric-value {
+  margin: 0.25rem 0 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.balance-card__metric-value.income {
+  color: var(--color-success);
+}
+
+.balance-card__metric-value.expense {
+  color: var(--color-danger);
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.stat-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-pill);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  background-color: rgba(37, 99, 235, 0.12);
+  color: var(--color-primary);
+}
+
+.stat-card__icon--success {
+  background-color: rgba(34, 197, 94, 0.12);
+  color: var(--color-success);
+}
+
+.stat-card__icon--warning {
+  background-color: rgba(234, 179, 8, 0.15);
+  color: var(--color-warning);
+}
+
+.stat-card__content {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.stat-card__label {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.stat-card__value {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.stat-card__hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.budget-progress {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.budget-progress__item {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.budget-progress__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.budget-progress__name {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.budget-progress__limit {
+  margin: 0.25rem 0 0;
+}
+
+.budget-progress__bar {
+  width: 100%;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.budget-progress__bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-primary), #60a5fa);
+}
+
+.budget-progress__footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.goals-overview {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.goals-overview__item {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.goals-overview__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.goals-overview__name {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.goals-overview__progress {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.goals-overview__progress-bar {
+  width: 100%;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+
+.goals-overview__progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+}
+
+.goals-overview__progress-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.recent-transactions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.recent-transactions__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.recent-transactions__reference {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.recent-transactions__date {
+  margin: 0.25rem 0 0;
+}
+
+.recent-transactions__amount {
+  font-weight: 600;
+}
+
+.recent-transactions__amount.income {
+  color: var(--color-success);
+}
+
+.recent-transactions__amount.expense {
+  color: var(--color-danger);
+}
+
+.chart-container {
+  height: 280px;
+}
+

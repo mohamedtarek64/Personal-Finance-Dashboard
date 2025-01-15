@@ -1,0 +1,15 @@
+.profile-list {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+}
+
+.profile-list dt {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.profile-list dd {
+  margin: 0.25rem 0 0;
+  font-weight: 600;
+}

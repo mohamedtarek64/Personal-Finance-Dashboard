@@ -1,0 +1,29 @@
+.transaction-item__reference {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.transaction-item__reference strong {
+  color: #0f172a;
+}
+
+.transaction-item__reference span {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.transaction-item__amount--income {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.transaction-item__amount--expense {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.transaction-item__actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
